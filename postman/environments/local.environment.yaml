@@ -1,0 +1,16 @@
+name: local
+values:
+  - key: base_url
+    value: ''
+  - key: keycloak_base_url
+    value: ''
+  - key: access_token
+    value: ''
+  - key: refresh_token
+    secret: true
+  - key: ad_view_sessionId
+    value: ''
+  - key: ad_view_heartbeat_interval_sec
+    value: ''
+  - key: quoteRef
+    value: ''

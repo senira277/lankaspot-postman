@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/cache-advertisement?advertisementRef=ad7df858-d\
+  3b1-49c7-b05b-d3a3e9bc5506"
+method: POST
+queryParams:
+  - key: advertisementRef
+    value: ad7df858-d3b1-49c7-b05b-d3a3e9bc5506
+    disabled: false
+    description: ""
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 2000

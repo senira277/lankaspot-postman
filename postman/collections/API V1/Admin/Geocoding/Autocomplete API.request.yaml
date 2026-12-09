@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/location/autocomplete?text=Colombo"
+method: POST
+queryParams:
+  text: Colombo
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 1000

@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{keycloak_base_url}}/realms/lankaspot/protocol/openid-connect/token"
+method: POST
+body:
+  type: urlencoded
+  content:
+    grant_type: client_credentials
+    client_id: lankaspot-backend-admin
+    client_secret: 386HwYzf4hhgHFpkmQdFnAGDjW2M38MHl2TrURxiJPKBDLm1SexkOd5zwYPiHyOo2256jYhVGdTYXna0abfURn
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+
+      pm.environment.set("access_token", response.access_token);
+      pm.environment.set("refresh_token", response.refresh_token);
+
+      console.log("Keycloak tokens updated successfully");
+    language: text/javascript
+order: 1000

@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{keycloak_base_url}}/admin/realms/lankaspot/users"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 1000

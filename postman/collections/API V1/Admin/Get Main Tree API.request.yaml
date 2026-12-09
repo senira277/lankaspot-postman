@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/get-main-tree?quoteRef=35"
+method: GET
+queryParams:
+  - key: quoteRef
+    value: "35"
+    disabled: false
+    description: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 10000

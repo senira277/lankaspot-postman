@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/review-quote"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "quoteRef": {{quoteRef}}
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 3000

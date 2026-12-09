@@ -1,0 +1,41 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/listings/getAllListings?functionalGroupId=1&categoryId=4&lat=6.0562552&lon=80.2214601&distance=5&minPrice&maxPrice&page=&size"
+method: GET
+queryParams:
+  - key: functionalGroupId
+    value: "1"
+    disabled: false
+    description: ""
+  - key: categoryId
+    value: "4"
+    disabled: false
+    description: ""
+  - key: lat
+    value: "6.0562552"
+    disabled: false
+    description: ""
+  - key: lon
+    value: "80.2214601"
+    disabled: false
+    description: ""
+  - key: distance
+    value: "5"
+    disabled: false
+    description: ""
+  - key: minPrice
+    value: null
+    disabled: false
+    description: ""
+  - key: maxPrice
+    value: null
+    disabled: false
+    description: ""
+  - key: page
+    value: ""
+    disabled: false
+    description: ""
+  - key: size
+    value: null
+    disabled: false
+    description: ""
+order: 5000

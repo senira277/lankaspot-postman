@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/listings/autocomplete?text=Richmond"
+method: POST
+queryParams:
+  text: Richmond
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 4000

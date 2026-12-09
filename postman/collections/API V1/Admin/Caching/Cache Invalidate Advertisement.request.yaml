@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/cache-invalidate-advertisement?advertisementRef\
+  =b9166629-0e4c-4aeb-b1a3-0467c89d77c9"
+method: POST
+queryParams:
+  advertisementRef: b9166629-0e4c-4aeb-b1a3-0467c89d77c9
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 3000

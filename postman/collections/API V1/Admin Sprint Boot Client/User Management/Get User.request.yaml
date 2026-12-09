@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{keycloak_base_url}}/admin/realms/lankaspot/users?email=test@example.com"
+method: GET
+queryParams:
+  - key: email
+    value: test@example.com
+    disabled: false
+    description: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 1338

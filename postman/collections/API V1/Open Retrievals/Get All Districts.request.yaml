@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/open-retrievals/get-all-districts"
+method: GET
+order: 1302

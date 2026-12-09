@@ -1,0 +1,94 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/save-property-info"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+    //   "quoteRef": {{quoteRef}}, //Remove or comment this line if you need to create a new Quote.
+      "functionalGroup": {
+        "id": 2,
+        "name": "sale"
+      },
+      "categoryId": 5,
+      "title": "Villa for sale | Matara | Postman 4",
+      "address": "Rassandeniya",
+      "cityId": 46,
+      "customerEmail": "kasun@gmail.com",
+      "customerName": "kasun Bosa",
+      "customerPhoneNumber": [
+        "0112831912"
+      ],
+      "description": "Villa for Sale in Matara very Good",
+      "distanceToNearestLandmarkInKm": 0.02,
+      "features": [
+        {
+          "featureId": 1,
+          "value": "10"
+        },
+        {
+          "featureId": 2,
+          "value": "8"
+        },
+        {
+          "featureId": 3,
+          "value": "8"
+        },
+        {
+          "featureId": 4,
+          "value": "5"
+        },
+        {
+          "featureId": 5,
+          "value": "5"
+        },
+        {
+          "featureId": 6,
+          "value": "500"
+        },
+        {
+          "featureId": 7,
+          "value": "80"
+        },
+        {
+          "featureId": 8,
+          "value": "8"
+        },
+        {
+          "featureId": 9,
+          "value": "0.5"
+        },
+        {
+          "featureId": 15,
+          "value": null
+        },
+        {
+          "featureId": 13,
+          "value": null
+        }
+      ],
+      "latitude": 5.9543572,
+      "longitude": 80.5428314,
+      "nearestLandmark": "UOR",
+      "price": 30000000,
+      "propertyLocationConsent": true,
+      "propertyLocationConsentText": "I consent to Lankaspot collecting and securely storing the exact location of my property for the purpose of improving property search, calculating distances, and providing location-based features. I understand that my exact property location will not be publicly displayed.",
+      "propertyLocationConsentVersion": "1",
+      
+      "town": "Rassandeniya"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+
+      if (response.data?.quoteRef != null) {
+          pm.environment.set("quoteRef", response.data.quoteRef);
+          console.log("quoteRef saved:", response.data.quoteRef);
+      }
+    language: text/javascript
+order: 1000

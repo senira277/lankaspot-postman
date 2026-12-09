@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/open-retrievals/get-all-cities?districtId=1"
+method: GET
+queryParams:
+  - key: districtId
+    value: "1"
+    disabled: false
+    description: ""
+order: 2000

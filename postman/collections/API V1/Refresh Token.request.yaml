@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{keycloak_base_url}}/realms/lankaspot/protocol/openid-connect/token"
+method: GET
+body:
+  type: urlencoded
+  content:
+    grant_type: refresh_token
+    client_id: lankaspot-api
+    client_secret: pSZlNE2X4QRuRJ2ckKQUqXtR4CQG2NehYdzVycVuWBSfpCMUvkDMu5Cf7UUks1VPZLPA7qUG8M1HoclxYC3GQN
+    refresh_token: "{{refresh_token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+
+      pm.environment.set("access_token", response.access_token);
+
+      if (response.refresh_token) {
+          pm.environment.set("refresh_token", response.refresh_token);
+      }
+
+      console.log("Access token refreshed successfully");
+    language: text/javascript
+order: 6000

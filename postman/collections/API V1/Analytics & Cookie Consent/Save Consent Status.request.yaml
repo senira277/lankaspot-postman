@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/consent/save"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "policyVersion" : "2026-11-23",
+        "analytics" : "true",
+        "marketing" : "true",
+        "necessary" : "true"
+        
+    }
+order: 2000

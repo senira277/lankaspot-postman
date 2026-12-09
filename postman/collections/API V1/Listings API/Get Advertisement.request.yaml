@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/listings/f262f173-b132-4475-a0d8-7b1de18c0c04"
+method: GET
+order: 1000

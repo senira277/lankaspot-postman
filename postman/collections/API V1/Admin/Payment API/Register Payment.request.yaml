@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/admin/register-payment"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "quoteRef": 37
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 941
