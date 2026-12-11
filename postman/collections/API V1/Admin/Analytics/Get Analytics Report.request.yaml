@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/report/{{advertisementRef}}/analytics?from=&to"
+method: GET
+queryParams:
+  from: ""
+  to: null
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 1000

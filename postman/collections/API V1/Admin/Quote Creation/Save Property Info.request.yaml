@@ -11,10 +11,10 @@ body:
         "name": "sale"
       },
       "categoryId": 5,
-      "title": "Villa for sale | Matara | Postman 4",
+      "title": "Villa for sale | Matara | Postman 5",
       "address": "Rassandeniya",
       "cityId": 46,
-      "customerEmail": "kasun@gmail.com",
+      "customerEmail": "kasun1@gmail.com",
       "customerName": "kasun Bosa",
       "customerPhoneNumber": [
         "0112831912"
