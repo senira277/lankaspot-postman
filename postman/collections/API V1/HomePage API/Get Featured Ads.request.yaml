@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/listings/featured"
+method: GET
+auth:
+  type: noauth
+order: 1000

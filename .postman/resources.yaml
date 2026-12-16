@@ -7,6 +7,10 @@ workspace:
 cloudResources:
   collections:
     ../postman/collections/API V1: 47283185-96fbef04-49b1-4fd0-a770-1e18d706c9f8
+  environments:
+    ../postman/environments/local.environment.yaml: 47283185-f6a95ada-4703-464c-89ec-dd88600a2f8b
+  globals:
+    ../postman/globals/workspace.globals.yaml: 7d726606-a98f-4810-856b-8c5936501125
 
 # All resources in the `postman/` folder are automatically registered in Local View.
 # Point to additional files outside the `postman/` folder to register them individually. Example:
